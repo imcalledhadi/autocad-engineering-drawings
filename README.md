@@ -4,7 +4,7 @@ A collection of **2D technical drawings and 3D CAD models** created in **AutoCAD
 
 ## 🛠️ Software & File Format Version
 
-- **AutoCAD DWG Format:** **`AC1032`** (**AutoCAD 2018 – 2024+**) - requires AutoCAD 2018 or newer (or DWG TrueView) to open `.dwg` files directly.
+- **AutoCAD DWG Format:** **`AC1032`** (**AutoCAD 2018 - 2024+**) - requires AutoCAD 2018 or newer (or DWG TrueView) to open `.dwg` files directly.
 
 ## 📂 Repository Contents
 
